@@ -83,7 +83,11 @@
 10
 ],
 "topics": [],
-"figs": [],
+"figs": [
+"video1-01",
+"video1-02",
+"video1-03"
+],
 "exercise": false
 },
 {
@@ -313,7 +317,10 @@
 ],
 "figs": [
 "3ff9b795c9",
-"d3b134529c"
+"video1-04",
+"d3b134529c",
+"video1-05",
+"video1-06"
 ],
 "exercise": false
 },
@@ -407,6 +414,7 @@
 "Параллель 20"
 ],
 "figs": [
+"video1-07",
 "35f1c530fd",
 "4a1ca2aced"
 ],
@@ -437,6 +445,7 @@
 "figs": [
 "51c57ac21e",
 "fcb0e3e5d3",
+"video1-08",
 "f3879dd233",
 "b393362ac3",
 "e0f26ccfe5",
@@ -547,7 +556,9 @@
 ],
 "figs": [
 "1a4a29b773",
-"96ce5eb38d"
+"96ce5eb38d",
+"video1-09",
+"video1-10"
 ],
 "exercise": false
 },
@@ -638,7 +649,10 @@
 "Построение прямоугольника"
 ],
 "figs": [
-"c51edcc07d"
+"c51edcc07d",
+"video1-11",
+"video1-12",
+"video1-13"
 ],
 "exercise": false
 },
@@ -721,7 +735,8 @@
 "bba21d0608",
 "9858d315c9",
 "b1d0474ab6",
-"326211cbc2"
+"326211cbc2",
+"video1-14"
 ],
 "exercise": false
 },
@@ -837,7 +852,8 @@
 ],
 "figs": [
 "14a6841a58",
-"16d2709b5d"
+"16d2709b5d",
+"video1-15"
 ],
 "exercise": false
 },
@@ -911,13 +927,20 @@
 "figs": [
 "ef1dbaef62",
 "c997785d00",
+"video1-16",
 "6c7a70c552",
 "b0da4547d4",
+"video1-17",
 "0c3bf3573a",
+"video1-18",
 "e4e756db48",
 "bd2faf6680",
+"video1-19",
 "6dd9ad742e",
-"bb87d2bf88"
+"video1-20",
+"bb87d2bf88",
+"video1-21",
+"video1-22"
 ],
 "exercise": false
 },
@@ -1188,7 +1211,10 @@
 "figs": [
 "0383200691",
 "067fd13af6",
-"4fa8096a7c"
+"video1-23",
+"4fa8096a7c",
+"video1-24",
+"video1-25"
 ],
 "exercise": false
 },
