@@ -3,7 +3,7 @@
 // Скрипты со хешем в имени и изображения — из кэша (они не меняются).
 const SHELL = "ga-shell-v2";
 const STATIC = "ga-static-v2";
-const CORE = ["./", "index.html", "config.json", "manifest.webmanifest", "content/index.json", "content/media.json", "content/quizzes.json", "content/glossary.json"];
+const CORE = ["./", "index.html", "config.json", "manifest.webmanifest", "content/index.json", "content/media.json", "content/quizzes.json", "content/glossary.json", "content/videos.json"];
 self.addEventListener("install", (e) => {
   e.waitUntil((async () => {
     const c = await caches.open(SHELL);
@@ -23,6 +23,8 @@ const isStatic = (u) => u.pathname.includes("/assets/") || u.pathname.includes("
 self.addEventListener("fetch", (e) => {
   const u = new URL(e.request.url);
   if (e.request.method !== "GET" || u.origin !== location.origin) return;
+  // Ролики видеотеки браузер загружает сам: Safari запрашивает их частями (Range), кэш такие ответы не хранит.
+  if (e.request.headers.has("range") || u.pathname.includes("/video/")) return;
   if (isStatic(u)) {
     e.respondWith((async () => {
       const c = await caches.open(STATIC);
